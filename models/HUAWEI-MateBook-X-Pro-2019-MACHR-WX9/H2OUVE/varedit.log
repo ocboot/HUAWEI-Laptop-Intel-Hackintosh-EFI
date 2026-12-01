@@ -1,0 +1,247 @@
+
+------ Log Start (03/15/20 22:49:34) ------
+Basic Info:
+  LogFile: D:\BIOS\H2OUVE_100.0.9.2\varedit.log
+  Version: Insyde H2OUVE (UEFI Variable Editor)
+
+2020/03/15 22:49:34
+
+
+------ Log Start (06/25/20 12:02:19) ------
+Basic Info:
+  LogFile: C:\Insyde BIOS Tools\H2OUVE_100.0.9.2\varedit.log
+  Version: Insyde H2OUVE (UEFI Variable Editor)
+
+2020/06/25 12:02:20
+
+
+------ Log Start (05/19/22 04:03:42) ------
+Basic Info:
+  LogFile: C:\Users\Administrator\Desktop\mac124\H2OUVE\varedit.log
+  Version: Insyde H2OUVE (UEFI Variable Editor)
+
+2022/05/19 04:03:44
+
+
+------ Log Start (05/19/22 04:06:36) ------
+Basic Info:
+  LogFile: C:\Users\Administrator\Desktop\mac124\H2OUVE\varedit.log
+  Version: Insyde H2OUVE (UEFI Variable Editor)
+
+2022/05/19 04:06:36
+"PK" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - authenticate variable, not allowed to update
+"KEK" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - authenticate variable, not allowed to update
+"db" {D719B2CB-3D3A-4596-A3BC-DAD00E67656F} - authenticate variable, not allowed to update
+"AuthVarKeyDatabase" {AAF32C78-947B-439A-A180-2E144EC37792} - authenticate variable, not allowed to update
+"AdministerSecureBoot" {59D1C24F-50F1-401A-B101-F33E0DAED443} - write variable success
+"AcpiGlobalVariable" {C020489E-6DB2-4EF2-9AA5-CA06FC11D36A} - write variable success
+"MTC" {EB704011-1402-11D3-8E77-00A0C969723B} - write variable success
+"Lang" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"PlatformLang" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"BiosGuardStatus" {9C57C6E2-4C78-42D9-9051-96B9D80C9C92} - write variable success
+"PegDataVar" {28CF6D27-0694-45D0-A06A-15266F1E8346} - write variable success
+"L05ConfigVar" {74D69ABB-57C3-4D7F-BFB4-26A2549610F1} - write variable success
+"SpdData" {70A9C11D-F710-42F8-89C1-BDE841DC9B45} - write variable success
+"CustomPlatformLang" {59D1C24F-50F1-401A-B101-F33E0DAED443} - write variable success
+"Custom" {A04A27F4-DF00-4D42-B552-39511302113D} - write variable success
+"ConIn" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"CurrentFD" {59D1C24F-50F1-401A-B101-F33E0DAED443} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"Boot2001" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"Boot2002" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"Boot2003" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"L05OkrData" {9669E125-FEDF-43F7-891A-5AF85EFCDEFC} - write variable success
+"CapsuleLongModeBuffer" {711C703F-C285-4B10-A3B0-36ECBD3C8BE2} - write variable success
+"FirmwarePerformance" {C095791A-3001-47B2-80C9-EAC7319F2FA4} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"LastEnumLang" {0E8C545B-A2EE-470D-8E26-BDA1A13C0AA3} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"OneTimeDisableFastBoot" {59D1C24F-50F1-401A-B101-F33E0DAED443} - write variable success
+"SetupMode" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - authenticate variable, not allowed to update
+"BRCM-pwrovr" {74B00BD9-805A-4D61-B51F-43268123D113} - write variable success
+"RestoreFactoryDefault" {59D1C24F-50F1-401A-B101-F33E0DAED443} - authenticate variable, not allowed to update
+"CustomSecurity" {59D1C24F-50F1-401A-B101-F33E0DAED443} - authenticate variable, not allowed to update
+"certdb" {59D1C24F-50F1-401A-B101-F33E0DAED443} - authenticate variable, not allowed to update
+"CurrentPolicy" {77FA9ABD-0359-4D32-BD60-28F4E78F784B} - authenticate variable, not allowed to update
+"SecureBootEnforce" {59D1C24F-50F1-401A-B101-F33E0DAED443} - authenticate variable, not allowed to update
+"SecureBoot" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - authenticate variable, not allowed to update
+"BootType" {A04A27F4-DF00-4D42-B552-39511302113D} - write variable success
+"VBiosInfo" {BBD1FD65-5668-4FB2-8999-231095717A07} - write variable success
+"ConOut" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"MemoryTypeInformation" {4C19049F-4137-4DD3-9C10-8B97A83FFDFA} - write variable success
+"SecureFlashInfo" {382AF2BB-FFFF-ABCD-AAEE-CCE099338877} - write variable success
+"MemoeryTypeUpdateInfo" {4C19049F-4137-4DD3-9C10-8B97A83FFDFA} - write variable success
+"BootDebugPolicyApplied" {77FA9ABD-0359-4D32-BD60-28F4E78F784B} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"Setup" {A04A27F4-DF00-4D42-B552-39511302113D} - write variable success
+"CurrentActivePolicy" {77FA9ABD-0359-4D32-BD60-28F4E78F784B} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"WindowsBootChainSvn" {77FA9ABD-0359-4D32-BD60-28F4E78F784B} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"UnlockID" {EAEC226F-C9A3-477A-A826-DDC716CDC0E3} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"UnlockIDCopy" {EAEC226F-C9A3-477A-A826-DDC716CDC0E3} - write variable success
+"LegacyDevOrder" {A56074DB-65FE-45F7-BD21-2D2BDD8E9652} - write variable success
+"BootingDeviceTypeInfo" {77FA9ABD-0359-4D32-BD60-28F4E78F784B} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"Boot0000" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"PBRDevicePath" {A9B5F8D2-CB6D-42C2-BC01-B5FFAAE4335E} - write variable success
+"Timeout" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"dbx" {D719B2CB-3D3A-4596-A3BC-DAD00E67656F} - authenticate variable, not allowed to update
+"OfflineUniqueIDRandomSeed" {EAEC226F-C9A3-477A-A826-DDC716CDC0E3} - write variable success
+"OfflineUniqueIDRandomSeedCRC" {EAEC226F-C9A3-477A-A826-DDC716CDC0E3} - write variable success
+"BugCheckProgress" {BA57E015-65B3-4C3C-B274-659192F699E3} - write variable success
+"BugCheckCode" {BA57E015-65B3-4C3C-B274-659192F699E3} - write variable success
+"BugCheckParameter1" {BA57E015-65B3-4C3C-B274-659192F699E3} - write variable success
+"Boot0002" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"PhysicalBootOrder" {59D1C24F-50F1-401A-B101-F33E0DAED443} - write variable success
+"prev-lang:kbd" {7C436110-AB2A-4BBB-A880-FE41995C9F82} - write variable success
+"boot-args" {7C436110-AB2A-4BBB-A880-FE41995C9F82} - write variable success
+"SystemAudioVolume" {7C436110-AB2A-4BBB-A880-FE41995C9F82} - write variable success
+"run-efi-updater" {7C436110-AB2A-4BBB-A880-FE41995C9F82} - write variable success
+"csr-active-config" {7C436110-AB2A-4BBB-A880-FE41995C9F82} - write variable success
+"UIScale" {4D1EDE05-38C7-4A6A-9CC6-4BCCA8B38C14} - write variable success
+"BootOrder" {A5CE328C-769D-11E9-94C7-8C85906BAC48} - write variable success
+"Boot0080" {A5CE328C-769D-11E9-94C7-8C85906BAC48} - write variable success
+"battery-health" {735B3B05-2634-4253-9DB8-5A048B418E3D} - write variable success
+"MrcS3RestoreVariable" {14EF381C-9721-434E-BE09-192AB97E781F} - write variable success
+"Boot0001" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"BootOrder" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+
+
+------ Log Start (03/05/23 12:04:04) ------
+Basic Info:
+  LogFile: C:\Users\K\Desktop\install-mac1263\H2OUVE\varedit.log
+  Version: Insyde H2OUVE (UEFI Variable Editor)
+
+2023/03/05 12:04:04
+
+
+------ Log Start (03/05/23 12:05:59) ------
+Basic Info:
+  LogFile: C:\Users\K\Desktop\install-mac1263\H2OUVE\varedit.log
+  Version: Insyde H2OUVE (UEFI Variable Editor)
+
+2023/03/05 12:05:59
+
+
+------ Log Start (03/05/23 12:22:28) ------
+Basic Info:
+  LogFile: C:\Users\K\Desktop\install-mac1263\H2OUVE\varedit.log
+  Version: Insyde H2OUVE (UEFI Variable Editor)
+
+2023/03/05 12:22:29
+"AuthVarKeyDatabase" {AAF32C78-947B-439A-A180-2E144EC37792} - authenticate variable, not allowed to update
+"SecureBootEnforce" {59D1C24F-50F1-401A-B101-F33E0DAED443} - authenticate variable, not allowed to update
+"PlatformLang" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"certdb" {59D1C24F-50F1-401A-B101-F33E0DAED443} - authenticate variable, not allowed to update
+"CurrentPolicy" {77FA9ABD-0359-4D32-BD60-28F4E78F784B} - authenticate variable, not allowed to update
+"RestoreFactoryDefault" {59D1C24F-50F1-401A-B101-F33E0DAED443} - authenticate variable, not allowed to update
+"EsrtLastAttemptVersion" {085C293A-051A-4CC2-B0A5-0DDB7105FDBF} - write variable success
+"EsrtLastAttemptStatus" {085C293A-051A-4CC2-B0A5-0DDB7105FDBF} - write variable success
+"Capsule0000" {39B68C46-F7FB-441B-B6EC-16B0F69821F3} - write variable success
+"CapsuleLast" {39B68C46-F7FB-441B-B6EC-16B0F69821F3} - write variable success
+"AdministerSecureBoot" {59D1C24F-50F1-401A-B101-F33E0DAED443} - write variable success
+"Tcg2PhysicalPresenceFlags" {AEB9C5C1-94F1-4D02-BFD9-4602DB2D3C54} - write variable success
+"Tcg2PhysicalPresence" {AEB9C5C1-94F1-4D02-BFD9-4602DB2D3C54} - write variable success
+"MTC" {EB704011-1402-11D3-8E77-00A0C969723B} - write variable success
+"AcpiGlobalVariable" {C020489E-6DB2-4EF2-9AA5-CA06FC11D36A} - write variable success
+"Lang" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"SecureFlashInfo" {382AF2BB-FFFF-ABCD-AAEE-CCE099338877} - write variable success
+"SPLC" {92DAAF2F-C02B-455B-B2EC-F5A3594F4AEA} - write variable success
+"WAND" {92DAAF2F-C02B-455B-B2EC-F5A3594F4AEA} - write variable success
+"WRDD" {92DAAF2F-C02B-455B-B2EC-F5A3594F4AEA} - write variable success
+"WRDS" {92DAAF2F-C02B-455B-B2EC-F5A3594F4AEA} - write variable success
+"BRDS" {42780DD5-9A7D-404C-80E4-7F7094360394} - write variable success
+"EWRD" {92DAAF2F-C02B-455B-B2EC-F5A3594F4AEA} - write variable success
+"WGDS" {92DAAF2F-C02B-455B-B2EC-F5A3594F4AEA} - write variable success
+"SADS" {92DAAF2F-C02B-455B-B2EC-F5A3594F4AEA} - write variable success
+"SADS" {42780DD5-9A7D-404C-80E4-7F7094360394} - write variable success
+"GPC" {92DAAF2F-C02B-455B-B2EC-F5A3594F4AEA} - write variable success
+"GPC" {42780DD5-9A7D-404C-80E4-7F7094360394} - write variable success
+"BiosGuardStatus" {9C57C6E2-4C78-42D9-9051-96B9D80C9C92} - write variable success
+"MemoryConfig" {C94F8C4D-9B9A-45FE-8A55-238B67302643} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"FirstBootAfterFlash" {59D1C24F-50F1-401A-B101-F33E0DAED443} - write variable success
+"WdtPersistentData" {78CE2354-CFBC-4643-AEBA-07A27FA892BF} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"SaPegData" {B414CAF8-8225-4D6F-B918-CDE5CB84CF0B} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"OemLastBiosVersion" {2AE9C79D-490D-47BB-AC9B-562F038520FB} - write variable success
+"CustomPlatformLang" {59D1C24F-50F1-401A-B101-F33E0DAED443} - write variable success
+"CpuSetupSgxEpochData" {B08F97FF-E6E8-4193-A997-5E9E9B0ADB32} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"SgxSetupVariable" {45B5ACB9-0359-49BE-ADB1-49377BD607F7} - write variable success
+"Custom" {A04A27F4-DF00-4D42-B552-39511302113D} - write variable success
+"Custom" {EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9} - write variable success
+"Custom" {72C5E28C-7783-43A1-8767-FAD73FCCAFA4} - write variable success
+"Custom" {5432122D-D034-49D2-A6DE-65A829EB4C74} - write variable success
+"Custom" {B08F97FF-E6E8-4193-A997-5E9E9B0ADB32} - write variable success
+"Custom" {4570B7F1-ADE8-4943-8DC3-406472842384} - write variable success
+"MeSetupStorageCustom" {5432122D-D034-49D2-A6DE-65A829EB4C74} - write variable success
+"RstOptaneConfig" {4DA4F952-2516-4D06-8975-65036403A8C7} - write variable success
+"SetPcrBanks" {8376BDCA-5E03-4735-951A-4A74141E5886} - write variable success
+"SinitSvnSetup" {ACDC5EEE-9014-4DA4-820F-D43B78010EC3} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"HwPlatformIdConfig" {7A2FEFDE-F782-4CF7-B340-A257494B9527} - write variable success
+"HwCustomPCD" {D18E9B48-ADB7-4280-AACA-C9723C8F70FA} - write variable success
+"TrEEPhysicalPresence" {F24643C2-C622-494E-8A0D-4632579C2D5B} - write variable success
+"TrEEPhysicalPresenceFlags" {F24643C2-C622-494E-8A0D-4632579C2D5B} - write variable success
+"ConIn" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"SwitchableGraphicsVariable" {B2B7C21F-1786-4A64-BE69-16CEF7647331} - write variable success
+"ConOut" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"Boot2001" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"Boot2002" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"Boot2003" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"VarErrorFlag" {04B37FE8-F6AE-480B-BDD5-37D98C5E89AA} - write variable success
+"MeSetup" {5432122D-D034-49D2-A6DE-65A829EB4C74} - write variable success
+"PsiSetupData" {59D1C24F-50F1-401A-B101-F33E0DAED443} - write variable success
+"ChinaRegin" {24C38995-0940-4318-ADEB-26BD5A2DF237} - write variable success
+"HwManagerF10" {D377B48F-FF53-4E5C-92BA-D504CD2E0738} - write variable success
+"CpuSetup" {B08F97FF-E6E8-4193-A997-5E9E9B0ADB32} - write variable success
+"PchSetup" {4570B7F1-ADE8-4943-8DC3-406472842384} - write variable success
+"MeSetupStorage" {5432122D-D034-49D2-A6DE-65A829EB4C74} - write variable success
+"SaSetup" {72C5E28C-7783-43A1-8767-FAD73FCCAFA4} - write variable success
+"FirmwarePerformance" {C095791A-3001-47B2-80C9-EAC7319F2FA4} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"HSTI_RESULTS" {8732B833-5367-422C-A77D-99E5B51039A8} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"S3MemVariable" {973218B9-1697-432A-8B34-4884B5DFB359} - write variable success
+"HwOsLock" {AA588FE0-81A4-4A94-86A9-3D66EC77EC77} - write variable success
+"BcdOneKeyVariable" {EB6A27F7-C334-4D84-8BFC-E129858759E2} - write variable success
+"BootstatTimeStamp" {A4C38995-0940-4318-ADEB-26BD5A2DF237} - write variable success
+"UnlockID" {EAEC226F-C9A3-477A-A826-DDC716CDC0E3} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"UnlockIDCopy" {EAEC226F-C9A3-477A-A826-DDC716CDC0E3} - write variable success
+"OfflineUniqueIDEKPub" {EAEC226F-C9A3-477A-A826-DDC716CDC0E3} - write variable success
+"OfflineUniqueIDEKPubCRC" {EAEC226F-C9A3-477A-A826-DDC716CDC0E3} - write variable success
+"LastEnumLang" {0E8C545B-A2EE-470D-8E26-BDA1A13C0AA3} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"Boot0001" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"Timeout" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"BugCheckProgress" {BA57E015-65B3-4C3C-B274-659192F699E3} - write variable success
+"BugCheckCode" {BA57E015-65B3-4C3C-B274-659192F699E3} - write variable success
+"BugCheckParameter1" {BA57E015-65B3-4C3C-B274-659192F699E3} - write variable success
+"OsIndications" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"FullReset" {59D1C24F-50F1-401A-B101-F33E0DAED443} - write variable success
+"HwSecureBootCheck" {D18E9B48-ADB7-4280-AACA-C9723C8F70FA} - write variable success
+"CustomSecurity" {59D1C24F-50F1-401A-B101-F33E0DAED443} - authenticate variable, not allowed to update
+"Setup" {A04A27F4-DF00-4D42-B552-39511302113D} - write variable success
+"SetupMode" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - authenticate variable, not allowed to update
+"SecureBoot" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - authenticate variable, not allowed to update
+"dbx" {D719B2CB-3D3A-4596-A3BC-DAD00E67656F} - authenticate variable, not allowed to update
+"Setup" {EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9} - write variable success
+"PlatformConfigurationChange" {E3CACF62-3062-4E1D-978E-46807AB9747D} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"WindowsBootChainSvn" {77FA9ABD-0359-4D32-BD60-28F4E78F784B} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"BootingDeviceTypeInfo" {77FA9ABD-0359-4D32-BD60-28F4E78F784B} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"VsmLocalKey2" {77FA9ABD-0359-4D32-BD60-28F4E78F784B} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"Boot0000" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"BootOrder" {8BE4DF61-93CA-11D2-AA0D-00E098032B8C} - write variable success
+"PhysicalBootOrder" {59D1C24F-50F1-401A-B101-F33E0DAED443} - write variable success
+"prev-lang:kbd" {7C436110-AB2A-4BBB-A880-FE41995C9F82} - write variable success
+"boot-args" {7C436110-AB2A-4BBB-A880-FE41995C9F82} - write variable success
+"SystemAudioVolume" {7C436110-AB2A-4BBB-A880-FE41995C9F82} - write variable success
+"csr-active-config" {7C436110-AB2A-4BBB-A880-FE41995C9F82} - write variable success
+"run-efi-updater" {7C436110-AB2A-4BBB-A880-FE41995C9F82} - write variable success
+"UIScale" {4D1EDE05-38C7-4A6A-9CC6-4BCCA8B38C14} - write variable success
+"DefaultBackgroundColor" {4D1EDE05-38C7-4A6A-9CC6-4BCCA8B38C14} - write variable success
+"OemPostCode" {BDFD4C93-A29B-421E-8C4E-57A8F07B917C} - write variable success
+"SetupCpuFeatures" {EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9} - write variable success
+"OemProcedureVariable" {20C36082-DDB3-42B3-9FBC-A6524C833462} - write variable success
+"MemoryOverwriteRequestControl" {E20939BE-32D4-41BE-A150-897F85D49829} - write variable success
+"CurrentActivePolicy" {77FA9ABD-0359-4D32-BD60-28F4E78F784B} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"BootDebugPolicyApplied" {77FA9ABD-0359-4D32-BD60-28F4E78F784B} - EFI_VARIABLE_RUNTIME_ACCESS is not set, not allowed to update (Variable Attribute=0x3)
+"MemoryOverwriteRequestControlLock" {BB983CCF-151D-40E1-A07B-4A17BE168292} - write variable FAIL!!
+"OneKeyCheck" {24C38995-0940-4318-ADEB-26BD5A2DF237} - write variable success
+
+
+------ Log Start (03/05/23 12:22:53) ------
+Basic Info:
+  LogFile: C:\Users\K\Desktop\install-mac1263\H2OUVE\varedit.log
+  Version: Insyde H2OUVE (UEFI Variable Editor)
+
+2023/03/05 12:22:54
+

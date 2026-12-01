@@ -1,0 +1,119 @@
+{
+  "repo": "HUAWEI-Laptop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "HUAWEI Laptop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HUAWEI Laptop Intel (14 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "huawei"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/HUAWEI/MagicBook Pro 2019 (HBL-WX9)",
+      "slug": "huawei-magicbook-pro-2019-hbl-wx9-efi",
+      "title_en": "HUAWEI MagicBook Pro 2019 HBL-WX9",
+      "folder": "HUAWEI-MagicBook-Pro-2019-HBL-WX9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MagicBook Pro 2020 (HBB-WX9)",
+      "slug": "huawei-magicbook-pro-2020-hbb-wx9-efi",
+      "title_en": "HUAWEI MagicBook Pro 2020 HBB-WX9",
+      "folder": "HUAWEI-MagicBook-Pro-2020-HBB-WX9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MagicBook X 15 2021 (BBR-WAX9)",
+      "slug": "huawei-magicbook-x-15-2021-bbr-wax9-efi",
+      "title_en": "HUAWEI MagicBook X 15 2021 BBR-WAX9",
+      "folder": "HUAWEI-MagicBook-X-15-2021-BBR-WAX9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MateBook 13 14 2019 (KLV-WX9 VLR-WX9 WRT-WX9)",
+      "slug": "huawei-matebook-13-14-2019-klv-wx9-vlr-wx9-wrt-wx9-efi",
+      "title_en": "HUAWEI MateBook 13 14 2019 KLV-WX9 VLR-WX9 WRT-WX9",
+      "folder": "HUAWEI-MateBook-13-14-2019-KLV-WX9-VLR-WX9-WRT-WX9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MateBook 13 14 2020 (KLVC-WXX9 WRTB-WXX9)",
+      "slug": "huawei-matebook-13-14-2020-klvc-wxx9-wrtb-wxx9-efi",
+      "title_en": "HUAWEI MateBook 13 14 2020 KLVC-WXX9 WRTB-WXX9",
+      "folder": "HUAWEI-MateBook-13-14-2020-KLVC-WXX9-WRTB-WXX9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MateBook D 14 15 2020 (BOHB-WAX9 NBLB-WAX9N)",
+      "slug": "huawei-matebook-d-14-15-2020-bohb-wax9-nblb-wax9n-efi",
+      "title_en": "HUAWEI MateBook D 14 15 2020 BOHB-WAX9 NBLB-WAX9N",
+      "folder": "HUAWEI-MateBook-D-14-15-2020-BOHB-WAX9-NBLB-WAX9N",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MateBook D 14 2018 (VLT-WX0 MRC-WX0)-MagicBook 2018",
+      "slug": "huawei-matebook-d-14-2018-vlt-wx0-mrc-wx0-magicbook-2018-efi",
+      "title_en": "HUAWEI MateBook D 14 2018 VLT-WX0 MRC-WX0 -MagicBook 2018",
+      "folder": "HUAWEI-MateBook-D-14-2018-VLT-WX0-MRC-WX0-MagicBook-2018",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MateBook E 2016 (HZ-WX9)",
+      "slug": "huawei-matebook-e-2016-hz-wx9-efi",
+      "title_en": "HUAWEI MateBook E 2016 HZ-WX9",
+      "folder": "HUAWEI-MateBook-E-2016-HZ-WX9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MateBook E 2017 (BL-WX9)",
+      "slug": "huawei-matebook-e-2017-bl-wx9-efi",
+      "title_en": "HUAWEI MateBook E 2017 BL-WX9",
+      "folder": "HUAWEI-MateBook-E-2017-BL-WX9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MateBook X 2017",
+      "slug": "huawei-matebook-x-2017-efi",
+      "title_en": "HUAWEI MateBook X 2017",
+      "folder": "HUAWEI-MateBook-X-2017",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MateBook X 2020 (EUL-WX9)",
+      "slug": "huawei-matebook-x-2020-eul-wx9-efi",
+      "title_en": "HUAWEI MateBook X 2020 EUL-WX9",
+      "folder": "HUAWEI-MateBook-X-2020-EUL-WX9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MateBook X Pro 2018 (MACH-WX9)",
+      "slug": "huawei-matebook-x-pro-2018-mach-wx9-efi",
+      "title_en": "HUAWEI MateBook X Pro 2018 MACH-WX9",
+      "folder": "HUAWEI-MateBook-X-Pro-2018-MACH-WX9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MateBook X Pro 2019 (MACHR-WX9)",
+      "slug": "huawei-matebook-x-pro-2019-machr-wx9-efi",
+      "title_en": "HUAWEI MateBook X Pro 2019 MACHR-WX9",
+      "folder": "HUAWEI-MateBook-X-Pro-2019-MACHR-WX9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HUAWEI/MateBook X Pro 2020 (MACHC-WAX9)",
+      "slug": "huawei-matebook-x-pro-2020-machc-wax9-efi",
+      "title_en": "HUAWEI MateBook X Pro 2020 MACHC-WAX9",
+      "folder": "HUAWEI-MateBook-X-Pro-2020-MACHC-WAX9",
+      "version": "1.0.8"
+    }
+  ]
+}
