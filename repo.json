@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "HUAWEI Laptop Intel",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HUAWEI Laptop Intel (14 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for HUAWEI Laptop Intel Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
